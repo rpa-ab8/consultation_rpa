@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+env/
+output/
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+# OS
+.DS_Store
+Thumbs.db
+
+.env
+
+*.log
+app.log
+run_project.bat
+test.py
+output/
+logs/
